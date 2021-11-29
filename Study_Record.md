@@ -3,6 +3,7 @@ Welcome to the CS_study wiki!
 # 스터디 기록
 - 12/11
   - 자람님의 REST API
+  - River님의 디자인 패턴
 - 12/18
 - 12/25(일정 변경 예정)
 
