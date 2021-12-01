@@ -5,6 +5,7 @@ Welcome to the CS_study wiki!
   - 자람님의 REST API
   - River님의 디자인 패턴
 - 12/18
+  - @forbid403 서비스 워커
 - 12/25(일정 변경 예정)
 
 # 과거 스터디 기록
