@@ -6,7 +6,7 @@ Welcome to the CS_study wiki!
   - River님의 디자인 패턴
 - 12/18
   - @forbid403 서비스 워커
-  - 알고리즘알고싶따 HashTable
+  - 알고리즘알고싶따 Sort Algorithms
 - 12/25(일정 변경 예정)
   - 하나님의 프로세스 간 동기화
 
